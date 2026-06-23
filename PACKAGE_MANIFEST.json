@@ -1,0 +1,237 @@
+[
+  {
+    "path": ".gitattributes",
+    "bytes": 101,
+    "sha256": "8223fa1f8aab19dfb0c08efef46bfe061814181ba9deddc82034e6fdda3327c7"
+  },
+  {
+    "path": ".github/workflows/ci.yml",
+    "bytes": 345,
+    "sha256": "f7e29ec0c651e5ec0b92a3ce02c09bee8513ce1025a49844a78925724a40861d"
+  },
+  {
+    "path": ".gitignore",
+    "bytes": 229,
+    "sha256": "7daae65ac179c52d8a1b75a88508c64c30bfcd84f3f27ae61a2a098cf2999608"
+  },
+  {
+    "path": "CITATION.cff",
+    "bytes": 592,
+    "sha256": "4503fa96a167dac125ec246e8de86d1b55f6d651bbdf38c1ef5a75413e3e9302"
+  },
+  {
+    "path": "CONTRIBUTING.md",
+    "bytes": 311,
+    "sha256": "96df7b54b49014aff8b18315ad4ff1209187169e755f2cf4293bc0b9a59ab676"
+  },
+  {
+    "path": "DATA_CARD.md",
+    "bytes": 3230,
+    "sha256": "28876e0833b74974a75789bccf70e3240600b06a2e5e69e85490f251ecd9955f"
+  },
+  {
+    "path": "DATA_LICENSES.md",
+    "bytes": 993,
+    "sha256": "0a2a66669971c019d489af0f1ac2e690005a48a0e86b91a10b671b66fde2d02a"
+  },
+  {
+    "path": "LICENSE",
+    "bytes": 1077,
+    "sha256": "b43cffac16c288bad70d3c349aeb773e1ca871f79b3c2f2ec492c40bd254b5af"
+  },
+  {
+    "path": "Makefile",
+    "bytes": 379,
+    "sha256": "c9ad19358e44b911a2a3b53cbf7e5f9cd778d3b78b7bbbb32beda6be2d062a2a"
+  },
+  {
+    "path": "README.md",
+    "bytes": 4588,
+    "sha256": "bfc2a826180a04b9be493bf2b4b1c550deb0227d51571a1a96f4d0eafa6f2367"
+  },
+  {
+    "path": "artifacts/.gitkeep",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "configs/demo.yaml",
+    "bytes": 698,
+    "sha256": "23134692b1194f607ad4b4b6861e34fbd364df42f120ab8d8dafbd9e8fdc0081"
+  },
+  {
+    "path": "configs/full.yaml",
+    "bytes": 695,
+    "sha256": "7a28f196349267171358f072616a40c8163d351a18f19f16b136ed79ae8804d3"
+  },
+  {
+    "path": "data/demo/LICENSE.txt",
+    "bytes": 170,
+    "sha256": "10610b5afe0831cb9c8cc562e58e046e30051083ace95692a4eb5dab3f57543a"
+  },
+  {
+    "path": "data/demo/checksums.sha256",
+    "bytes": 285,
+    "sha256": "c79726777e650c2d3b19abd9787caf2a989a15b32c6c73b1b06e1c92c33c31c1"
+  },
+  {
+    "path": "data/demo/demo_multisource_daily.csv",
+    "bytes": 1166275,
+    "sha256": "bac512bbb619c875c1b1b9b49ccce6aedfb35d79c30edf1e97a8ea12a118f629"
+  },
+  {
+    "path": "data/demo/selected_skus.csv",
+    "bytes": 524,
+    "sha256": "218c2b07e2ab408af662d2c4292b6e19747f4343f110b083cb83e5d578f3c425"
+  },
+  {
+    "path": "data/metadata/README.md",
+    "bytes": 266,
+    "sha256": "694e39d5bd051e693271648c3d8642ed164d4965b92795348eba4af6d71a505b"
+  },
+  {
+    "path": "data/metadata/region_weights.csv",
+    "bytes": 342,
+    "sha256": "340572db1e0e54c146cebb5e2d6d5bc2944e8a586a73e3f01afa8bd2ef987943"
+  },
+  {
+    "path": "data/metadata/regions.csv",
+    "bytes": 143,
+    "sha256": "9068890f2d83f2baed6c2de7b5900f3bf42367ddc243a04949ab5e94173c6bec"
+  },
+  {
+    "path": "data/processed/.gitkeep",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "data/raw/.gitkeep",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "environment.yml",
+    "bytes": 283,
+    "sha256": "f68b2847e98ba76407cec6a54509bf4110edaf1713d6007812f5ed48b3ab9121"
+  },
+  {
+    "path": "pyproject.toml",
+    "bytes": 908,
+    "sha256": "f4cd392efe7c5cc60d3f08d649cd510b71e2d0d829088d657d9eab4b9c6474d5"
+  },
+  {
+    "path": "requirements.txt",
+    "bytes": 110,
+    "sha256": "f84764b14c20873cabc60954d22bdeb509074535a84793a012bc8d2d9d349720"
+  },
+  {
+    "path": "results/.gitkeep",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "run_demo.bat",
+    "bytes": 100,
+    "sha256": "f69c340b5384bf7f89b3d51abaf74c2ff278cfa1f588b92fd152bf9ce225b77e"
+  },
+  {
+    "path": "run_demo.sh",
+    "bytes": 102,
+    "sha256": "c91f76b8996f3c15dac07b7fb78e92d097eb5b555ea5cf1ec1a2540040418077"
+  },
+  {
+    "path": "scripts/download_real_data.py",
+    "bytes": 4153,
+    "sha256": "95427a983d14bbcb82f786e9b0a9ecf4d6942aae9c04b59e79cf4a774c06dd39"
+  },
+  {
+    "path": "scripts/generate_demo_data.py",
+    "bytes": 3375,
+    "sha256": "3b4a1a494b408274b8c6bdcd3cf60e85104d7048f8a0a1e027dbfac5f7ebbe14"
+  },
+  {
+    "path": "scripts/preprocess_real_data.py",
+    "bytes": 8767,
+    "sha256": "e60d565f9f1afa7f5a141372e36b02d314df9d26b9c0c58670ee042404657051"
+  },
+  {
+    "path": "scripts/validate_package.py",
+    "bytes": 1303,
+    "sha256": "53b1eb0e232461d247aee57758aa0613913668845a7cf73d5f8894ea9b12d73d"
+  },
+  {
+    "path": "src/msf_net/__init__.py",
+    "bytes": 94,
+    "sha256": "303269b768ab8f3210210ec85353d8ec72e1ea8be36ba7d1829af30bee497977"
+  },
+  {
+    "path": "src/msf_net/data.py",
+    "bytes": 8007,
+    "sha256": "852e84408822686e11db66dfdad3c6afcd457e0ac4cd9641e3f3ddffc45cd4b1"
+  },
+  {
+    "path": "src/msf_net/engine.py",
+    "bytes": 3661,
+    "sha256": "90bad920ea1c309ac849b906ae2ddf47f4f8fbfb0df173bf7bd8310559a2211e"
+  },
+  {
+    "path": "src/msf_net/evaluate.py",
+    "bytes": 2455,
+    "sha256": "a117712929f662c18c5d937f7917fb9f0f15a8325dc0238738fbb59245e946fb"
+  },
+  {
+    "path": "src/msf_net/features.py",
+    "bytes": 3371,
+    "sha256": "d917ab4d84557a2bf682ca88f2f689acc100eb7d0362684cd9b14246bf325b07"
+  },
+  {
+    "path": "src/msf_net/losses.py",
+    "bytes": 2080,
+    "sha256": "00f3bfcce39cf2d1f93e93ebf1df633fcbeee46c1ec22b6523b2f8af17cf3fba"
+  },
+  {
+    "path": "src/msf_net/metrics.py",
+    "bytes": 1909,
+    "sha256": "d014976b7d62e16b4ff323417326727f51932c9e480d75e1e0a7f41a9808933b"
+  },
+  {
+    "path": "src/msf_net/model.py",
+    "bytes": 8688,
+    "sha256": "9d6d1d18b0ac66aa3c0460a045cbc913e25dd9ba1f76216d441361571552ecc4"
+  },
+  {
+    "path": "src/msf_net/train.py",
+    "bytes": 6100,
+    "sha256": "ee2d288cad60d305e8fbe5c81422c6b71e37ae174b2653dd8780be6cf5674197"
+  },
+  {
+    "path": "src/msf_net/utils.py",
+    "bytes": 1185,
+    "sha256": "ab9930f94d856b6414f579be9416c5762c9f5475121f16e5a7b8a2dfd27f1d22"
+  },
+  {
+    "path": "tests/test_data.py",
+    "bytes": 692,
+    "sha256": "fa1bebb65a476bb1837f631f03fa7ff6b740a6610df059b8d793551f3584f763"
+  },
+  {
+    "path": "tests/test_features.py",
+    "bytes": 631,
+    "sha256": "d7f0479284472a9b653d076873ea9ab7a5f11a89acda4e1988f06e8edb63a550"
+  },
+  {
+    "path": "tests/test_losses.py",
+    "bytes": 911,
+    "sha256": "d19cba3a3281185c23adc8cc8c215845a04a279cba8abf36f7bc478f2fb62a5e"
+  },
+  {
+    "path": "tests/test_metrics.py",
+    "bytes": 337,
+    "sha256": "336d83d8010f1dba1f33ba6a92380ec5d2a34aebdaea14a5da71e72c53012b81"
+  },
+  {
+    "path": "tests/test_model.py",
+    "bytes": 831,
+    "sha256": "199bd6eace82fcb301182ea4fd8912463659111eb2d0a8c6cd313c15c3187fc7"
+  }
+]

@@ -1,0 +1,5 @@
+region,weight,provenance
+Shouguang_Shndong,0.25,equal-weight default; replace with verified sourcing data
+Kunming_Yunnan,0.25,equal-weight default; replace with verified sourcing data
+Guangzhou_Guangdong,0.25,equal-weight default; replace with verified sourcing data
+Wuhan_Hubei,0.25,equal-weight default; replace with verified sourcing data

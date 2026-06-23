@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite the archived software release and the associated manuscript when available."
+title: "MSF-Net Open-Source Package"
+type: software
+authors:
+  - family-names: Zhang
+    given-names: Jie
+  - family-names: Chang
+    given-names: Yue
+  - family-names: Chang
+    given-names: Xiang
+  - family-names: Kong
+    given-names: Hong
+  - family-names: Lee
+    given-names: Shiou Yih
+  - family-names: Wang
+    given-names: Yujiao
+version: "1.0.0"
+date-released: "2026-06-23"
+license: MIT
+repository-code: "https://github.com/CHANGXIANG8888/Multi-Source-Fusion-Net"

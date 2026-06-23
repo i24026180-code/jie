@@ -1,0 +1,2 @@
+The synthetic files in this directory are dedicated to the public domain under CC0 1.0.
+They contain no real store, customer, employee, supplier, or transaction records.

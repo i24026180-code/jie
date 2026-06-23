@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "msf-net"
+version = "1.0.0"
+description = "Multi-source probabilistic and cost-aware demand forecasting for perishable supply chains"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+  {name = "MSF-Net contributors"}
+]
+dependencies = [
+  "numpy>=1.26",
+  "pandas>=2.0",
+  "torch>=2.1",
+  "PyYAML>=6.0",
+  "scikit-learn>=1.3",
+  "scipy>=1.10",
+  "requests>=2.31",
+  "kagglehub>=0.3.13"
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.5"]
+
+[project.scripts]
+msf-train = "msf_net.train:main"
+msf-evaluate = "msf_net.evaluate:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

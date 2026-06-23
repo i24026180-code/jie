@@ -1,0 +1,35 @@
+cpu_threads: 1
+seed: 20260623
+data:
+  file: data/demo/demo_multisource_daily.csv
+  window: 30
+  horizon: 7
+  train_fraction: 0.70
+  validation_fraction: 0.15
+  batch_size: 64
+  max_windows_per_split: 512
+  num_workers: 0
+model:
+  demand_dim: 13
+  weather_dim: 8
+  promo_dim: 4
+  seasonal_dim: 16
+  d_model: 16
+  tcn_dilations: [1, 2]
+  tcn_kernel_size: 3
+  weather_layers: 1
+  attention_heads: 2
+  promo_hidden: 8
+  dropout: 0.10
+  quantiles: [0.10, 0.50, 0.90]
+training:
+  epochs: 1
+  patience: 2
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  probabilistic_weight: 1.0
+  decision_weight: 1.0
+  gradient_clip: 1.0
+output:
+  checkpoint: artifacts/demo_best.pt
+  metrics: results/demo_metrics.json
